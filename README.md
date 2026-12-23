@@ -41,8 +41,8 @@ Detalle completo en [`TECNOLOGIAS.md`](TECNOLOGIAS.md).
 ## Puesta en marcha
 
 ```bash
-git clone https://github.com/reportesdce-devs/Practicas.git
-cd Practicas
+git clone https://github.com/reportesdce-devs/rdce-isnd-practicas.git
+cd rdce-isnd-practicas
 npm install
 cp .env.example .env      # y completa las 3 variables
 npm run dev               # → http://localhost:5173
